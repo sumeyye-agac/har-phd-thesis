@@ -258,12 +258,13 @@ rm data/processed/opportunity_splits.pkl
 If you use this repository, models, or experimental setup, please cite the PhD thesis:
 
 **APA Style:**  
-Agac, S. *Boosting Lightweight Human Activity Recognition on Edge Devices With Knowledge Distillation and Attention Mechanisms* (PhD Dissertation). Bogazici University.
+Agac, S. (2024). *Enhancing Lightweight Models for Efficient Sensor-based Human Activity Recognition* (PhD Dissertation). Bogazici University.
 
 ```bibtex
 @phdthesis{agac_har,  
-  title       = {Boosting Lightweight Human Activity Recognition on Edge Devices With Knowledge Distillation and Attention Mechanisms},  
+  title       = {Enhancing Lightweight Models for Efficient Sensor-based Human Activity Recognition},  
   author      = {Agac, Sumeyye},  
+  year        = {2024},  
   school      = {Bogazici University},  
   address     = {Istanbul, Turkey},  
   advisor     = {Ozlem Durmaz Incel},  
