@@ -150,7 +150,7 @@ Models follow a consistent naming pattern: `{Variant}-Att-{Type}-{Params}-{Layer
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/sumeyye-agac/har-phd-thesis.git
    cd har-phd-thesis
    ```
 2. **Create virtual environment (recommended)**
